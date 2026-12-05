@@ -238,6 +238,11 @@ python -m pytest -q
 
 CI runs ruff and pytest on Ubuntu and Windows with Python 3.11 and 3.14. All data in `examples/` and in the tests is synthetic.
 
+## Related projects
+
+- [payroll-check](https://github.com/chasebuilds/payroll-check): payroll rules checker
+- [sched-solve](https://github.com/chasebuilds/sched-solve): staff shift scheduler for small shops
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
