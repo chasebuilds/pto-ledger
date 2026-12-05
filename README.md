@@ -242,6 +242,7 @@ CI runs ruff and pytest on Ubuntu and Windows with Python 3.11 and 3.14. All dat
 
 - [payroll-check](https://github.com/chasebuilds/payroll-check): payroll rules checker
 - [sched-solve](https://github.com/chasebuilds/sched-solve): staff shift scheduler for small shops
+- [shift-swap](https://github.com/chasebuilds/shift-swap): shift swap and pickup rules engine
 
 ## License
 
