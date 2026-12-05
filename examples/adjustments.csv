@@ -1,0 +1,4 @@
+employee_id,bucket,date,hours,note
+E0020,vacation,2025-03-31,4,correction from prior payroll system
+E0009,vacation,2025-03-31,-4,correction from prior payroll system
+E0014,vacation,2025-03-31,-4,correction from prior payroll system

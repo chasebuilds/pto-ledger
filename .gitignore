@@ -1,0 +1,25 @@
+# caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# outputs
+out/
+
+# notes
+HANDOFF.md
+task_plan.md
+findings.md
+progress.md
+
+# real payroll or HR data never belongs in this repo
+real/
+*.real.csv
+*.real.xlsx
+.env

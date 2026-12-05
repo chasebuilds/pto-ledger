@@ -1,0 +1,79 @@
+# Sample leave policies for an invented company. Policies are user data: nothing here encodes
+# any jurisdiction's law. Replace every number with what your own written policy says.
+
+[payroll]
+# Weekly and biweekly pay periods end on this date plus multiples of 7 or 14 days.
+weekly_anchor = 2025-01-03
+biweekly_anchor = 2025-01-03
+
+[groups.office]
+description = "Office staff, paid biweekly or semimonthly"
+full_time_hours = 40
+
+[groups.office.buckets.vacation]
+description = "Vacation accrued every pay period, more with tenure"
+method = "per_period"
+year_basis = "calendar"
+waiting_period_days = 90
+cap = 160
+carryover_max = 80
+negative_floor = -16
+payout_on_termination = true
+rounding_increment = "0.01"
+rounding_mode = "half_up"
+tiers = [
+  { min_years = 0, annual_hours = 80, label = "0-2y" },
+  { min_years = 3, annual_hours = 120, label = "3-4y", effective_to = 2025-12-31 },
+  { min_years = 5, annual_hours = 160, label = "5y+" },
+  # a policy change: from 2026 the 3-4 year tier earns 128 hours a year
+  { min_years = 3, annual_hours = 128, label = "3-4y (2026)", effective_from = 2026-01-01 },
+]
+
+[groups.office.buckets.sick]
+description = "Sick leave earned per hour worked"
+method = "per_hour"
+per_hours = 30
+year_basis = "calendar"
+cap = 72
+annual_accrual_max = 48
+carryover_max = 40
+payout_on_termination = false
+rounding_increment = "0.0001"
+tiers = [{ min_years = 0, hours = 1 }]
+
+[groups.office.buckets.floating_holiday]
+description = "Two floating days granted every January 1, prorated in the hire year"
+method = "front_load"
+year_basis = "calendar"
+carryover_max = 0
+prorate_first_year = true
+rounding_increment = "0.25"
+rounding_mode = "down"
+tiers = [{ min_years = 0, hours = 16 }]
+
+[groups.field]
+description = "Field crew, paid weekly, anniversary-year policy"
+full_time_hours = 40
+
+[groups.field.buckets.vacation]
+method = "monthly"
+year_basis = "anniversary"
+waiting_period_days = 30
+cap = 120
+carryover_max = 40
+payout_on_termination = true
+tiers = [
+  { min_years = 0, hours = 6.67 },
+  { min_years = 2, hours = 8 },
+  { min_years = 7, hours = 10 },
+]
+
+[groups.field.buckets.sick]
+method = "front_load"
+year_basis = "anniversary"
+use_after_days = 90
+carryover_max = 24
+cap = 64
+negative_floor = -8
+payout_on_termination = false
+tiers = [{ min_years = 0, hours = 40 }]

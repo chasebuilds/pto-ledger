@@ -1,0 +1,25 @@
+employee_id,name,hire_date,termination_date,status,scheduled_hours,pay_frequency,policy_group,pay_rate
+E0001,Employee 0001,2017-07-17,2026-07-03,full_time,40,biweekly,office,21.85
+E0002,Employee 0002,2020-12-25,,part_time,30,semimonthly,office,47.16
+E0003,Employee 0003,2020-05-29,,full_time,40,weekly,field,35.98
+E0004,Employee 0004,2024-04-04,,full_time,40,biweekly,office,54.33
+E0005,Employee 0005,2017-09-07,,full_time,40,biweekly,office,34.95
+E0006,Employee 0006,2017-01-17,2025-01-07,part_time,30,biweekly,office,30.93
+E0007,Employee 0007,2022-12-12,,full_time,40,weekly,field,22.45
+E0008,Employee 0008,2023-11-25,,full_time,40,weekly,field,28.64
+E0009,Employee 0009,2018-06-05,,part_time,24,biweekly,office,48.17
+E0010,Employee 0010,2026-04-28,,full_time,40,semimonthly,office,24.18
+E0011,Employee 0011,2024-02-28,2026-04-24,full_time,40,weekly,field,32.5
+E0012,Employee 0012,2024-05-31,,full_time,40,semimonthly,office,28.33
+E0013,Employee 0013,2021-10-22,,full_time,40,semimonthly,office,35.54
+E0014,Employee 0014,2017-05-18,2025-08-12,part_time,30,semimonthly,office,40.65
+E0015,Employee 0015,2021-07-30,,full_time,40,semimonthly,office,23.22
+E0016,Employee 0016,2022-09-01,2026-08-26,full_time,40,biweekly,office,42.31
+E0017,Employee 0017,2025-06-25,,full_time,40,weekly,field,42.84
+E0018,Employee 0018,2023-06-26,,full_time,40,weekly,field,54.99
+E0019,Employee 0019,2019-08-13,,full_time,40,weekly,field,39.24
+E0020,Employee 0020,2019-11-18,,full_time,40,biweekly,office,28.11
+E0021,Employee 0021,2019-08-06,,full_time,40,weekly,field,49.48
+E0022,Employee 0022,2026-08-30,,part_time,30,semimonthly,office,52.46
+E0023,Employee 0023,2025-04-16,,full_time,40,biweekly,office,46.43
+E0024,Employee 0024,2017-12-30,,full_time,40,biweekly,office,33.67
